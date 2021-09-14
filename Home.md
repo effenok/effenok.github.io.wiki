@@ -9,6 +9,10 @@ Here, I will have WIPs and page ideas for my web-site.
 * all awful OSI terminology
 * "overlay" model to think about network layers
 
+[[reliable service|reliableservice]]
+
+try to get a definition of reliable service
+
 [[TCP or UDP|tcporudp]]
 
 * understanding head-of-line blocking
