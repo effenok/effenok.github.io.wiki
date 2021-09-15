@@ -23,3 +23,8 @@ try to get a definition of reliable service
 
 * congestion collapse; what happened, "useless retransmissions"
 * congestion?
+
+
+[[Routing Notes|routing]]
+
+* RIP multicast / sending packet over CSMA/CD busses
