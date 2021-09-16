@@ -28,3 +28,4 @@ try to get a definition of reliable service
 [[Routing Notes|routing]]
 
 * RIP multicast / sending packet over CSMA/CD busses
+* OSPF multicast addresses, why are they
